@@ -1,66 +1,550 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<div align="center">
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+# 🏨 HOTEL RESERVATION SYSTEM
+
+### Sistem Reservasi Hotel Berbasis Web
+
+<p>
+  <b>Booking • Room Management • Reservation • Payment • User Management</b>
 </p>
 
-## About Laravel
+<br>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+<img src="https://img.shields.io/badge/Laravel-10-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-8.x-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+<br><br>
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+<img src="https://img.shields.io/github/stars/hansss07/reservasi-hotel?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/github/forks/hansss07/reservasi-hotel?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/github/last-commit/hansss07/reservasi-hotel?style=for-the-badge&logo=github"/>
 
-## Learning Laravel
+</div>
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+---
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+## 📖 About The Project
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+**Hotel Reservation System** adalah aplikasi reservasi hotel berbasis web yang dikembangkan menggunakan **Laravel 10**.
 
-## Laravel Sponsors
+Aplikasi ini dirancang untuk membantu proses pengelolaan hotel, mulai dari **pengelolaan kamar, reservasi pelanggan, pengelolaan pengguna, hingga proses pembayaran** dalam satu sistem terintegrasi.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+Project ini juga dibuat sebagai implementasi pembelajaran dalam bidang **Web Development, Database Management, Software Engineering, dan System Design**.
 
-### Premium Partners
+### 🎯 Main Goal
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
+> Membangun sistem reservasi hotel yang terstruktur, mudah digunakan, dan mampu membantu proses pengelolaan reservasi secara digital.
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+# ✨ Key Features
 
-## Code of Conduct
+## 👤 Customer
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Customer dapat menggunakan sistem untuk:
 
-## Security Vulnerabilities
+* 🔐 Register & Login
+* 🏨 Melihat kamar yang tersedia
+* 🔎 Melihat detail kamar
+* 📅 Melakukan reservasi kamar
+* 🧾 Melihat detail reservasi
+* 💳 Melakukan proses pembayaran
+* 📋 Melihat riwayat reservasi
+* 👤 Mengelola profil
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+---
 
-## License
+## 🧑‍💼 Resepsionis
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Resepsionis memiliki akses untuk membantu operasional hotel:
+
+* 📊 Melihat data reservasi
+* 👥 Melihat data customer
+* 🏨 Melihat status kamar
+* 📅 Mengelola reservasi
+* 🧾 Memproses data pemesanan
+* 🔄 Memperbarui status reservasi
+
+---
+
+## 👨‍💻 Administrator
+
+Administrator memiliki kontrol terhadap sistem:
+
+* 📊 Dashboard
+* 👥 Manajemen user
+* 🏨 Manajemen kamar
+* 📋 Manajemen reservasi
+* 💰 Manajemen pembayaran
+* 📈 Monitoring data sistem
+* ⚙️ Pengelolaan data hotel
+
+---
+
+# 🔄 Reservation Flow
+
+```text
+                    ┌──────────────┐
+                    │   CUSTOMER   │
+                    └──────┬───────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ Login / Register│
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ Browse Rooms    │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ Select Room     │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ Make Reservation│
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ Payment Process │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ Confirmation    │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ Reservation Done│
+                  └─────────────────┘
+```
+
+---
+
+# 🏗️ System Architecture
+
+Project menggunakan pendekatan **Laravel MVC (Model-View-Controller)**.
+
+```text
+┌──────────────────────────────────────┐
+│              USER                    │
+│ Customer / Resepsionis / Admin       │
+└──────────────────┬───────────────────┘
+                   │
+                   ▼
+┌──────────────────────────────────────┐
+│              ROUTES                  │
+│        Web Routes / Endpoints        │
+└──────────────────┬───────────────────┘
+                   │
+                   ▼
+┌──────────────────────────────────────┐
+│            CONTROLLER                │
+│      Business Logic & Validation     │
+└──────────────────┬───────────────────┘
+                   │
+                   ▼
+┌──────────────────────────────────────┐
+│               MODEL                  │
+│       Database & Application Data    │
+└──────────────────┬───────────────────┘
+                   │
+                   ▼
+┌──────────────────────────────────────┐
+│              MySQL                   │
+│        reservasi_hotel Database      │
+└──────────────────────────────────────┘
+```
+
+---
+
+# 🗄️ Database
+
+Database yang digunakan dalam project:
+
+```text
+Database Name
+└── reservasi_hotel
+```
+
+Beberapa entitas utama dalam sistem:
+
+```text
+Users
+  │
+  ├───────────────┐
+  │               │
+  ▼               ▼
+Reservasi       Pembayaran
+  │
+  ▼
+Kamar
+```
+
+### 📌 Main Tables
+
+| Table        | Description                      |
+| ------------ | -------------------------------- |
+| `users`      | Menyimpan data pengguna dan role |
+| `kamar`      | Menyimpan informasi kamar hotel  |
+| `reservasis` | Menyimpan data reservasi         |
+| `pembayaran` | Menyimpan informasi pembayaran   |
+
+> Database SQL juga tersedia pada repository melalui file `reservasi_hotel.sql`.
+
+---
+
+# 🛠️ Tech Stack
+
+<div align="center">
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=laravel,php"/>
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js"/>
+
+### Database
+
+<img src="https://skillicons.dev/icons?i=mysql"/>
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+
+</div>
+
+---
+
+# 📂 Project Structure
+
+Struktur utama repository mengikuti struktur aplikasi Laravel:
+
+```text
+reservasi-hotel/
+│
+├── 📁 app/
+│   ├── Http/
+│   ├── Models/
+│   └── ...
+│
+├── 📁 bootstrap/
+│
+├── 📁 config/
+│
+├── 📁 database/
+│   ├── migrations/
+│   └── seeders/
+│
+├── 📁 public/
+│
+├── 📁 resources/
+│   ├── css/
+│   ├── js/
+│   └── views/
+│
+├── 📁 routes/
+│   └── web.php
+│
+├── 📁 storage/
+│
+├── 📁 tests/
+│
+├── 📄 artisan
+├── 📄 composer.json
+├── 📄 package.json
+├── 📄 reservasi_hotel.sql
+└── 📄 README.md
+```
+
+Struktur tersebut juga terlihat langsung pada repository GitHub kamu.
+
+---
+
+# ⚙️ Installation
+
+## 1. Clone Repository
+
+```bash
+git clone https://github.com/hansss07/reservasi-hotel.git
+```
+
+## 2. Masuk ke Folder
+
+```bash
+cd reservasi-hotel
+```
+
+## 3. Install Composer Dependencies
+
+```bash
+composer install
+```
+
+## 4. Install NPM Dependencies
+
+```bash
+npm install
+```
+
+## 5. Copy Environment File
+
+```bash
+cp .env.example .env
+```
+
+Windows:
+
+```bash
+copy .env.example .env
+```
+
+## 6. Generate Application Key
+
+```bash
+php artisan key:generate
+```
+
+---
+
+# 🗄️ Database Setup
+
+Buat database MySQL:
+
+```sql
+CREATE DATABASE reservasi_hotel;
+```
+
+Kemudian konfigurasi file `.env`:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=reservasi_hotel
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Setelah itu jalankan:
+
+```bash
+php artisan migrate
+```
+
+atau gunakan file SQL yang tersedia:
+
+```text
+reservasi_hotel.sql
+```
+
+---
+
+# ▶️ Run The Application
+
+Jalankan Laravel:
+
+```bash
+php artisan serve
+```
+
+Kemudian jalankan Vite:
+
+```bash
+npm run dev
+```
+
+Aplikasi dapat diakses melalui:
+
+```text
+http://127.0.0.1:8000
+```
+
+---
+
+# 🔐 User Roles
+
+Sistem menggunakan konsep **Role-Based Access Control**.
+
+```text
+                 ┌─────────────┐
+                 │    USER     │
+                 └──────┬──────┘
+                        │
+           ┌────────────┼────────────┐
+           ▼            ▼            ▼
+       CUSTOMER     RESEPSIONIS     ADMIN
+           │            │            │
+           ▼            ▼            ▼
+       Booking       Manage        Full
+        Room       Reservation     Access
+```
+
+Setiap role memiliki hak akses yang berbeda sesuai kebutuhan sistem.
+
+---
+
+# 📸 Application Preview
+
+> **Tambahkan screenshot asli aplikasi di bawah ini.**
+
+Contoh layout:
+
+<div align="center">
+
+### 🏠 Homepage
+
+<img src="screenshots/home.png" width="850"/>
+
+<br><br>
+
+### 🔐 Login
+
+<img src="screenshots/login.png" width="850"/>
+
+<br><br>
+
+### 🏨 Room Management
+
+<img src="screenshots/rooms.png" width="850"/>
+
+<br><br>
+
+### 📋 Reservation
+
+<img src="screenshots/reservation.png" width="850"/>
+
+<br><br>
+
+### 📊 Dashboard
+
+<img src="screenshots/dashboard.png" width="850"/>
+
+</div>
+
+---
+
+# 🧪 Testing
+
+Project juga menyediakan struktur `tests` Laravel untuk mendukung pengujian aplikasi.
+
+Contoh menjalankan testing:
+
+```bash
+php artisan test
+```
+
+---
+
+# 🔮 Future Improvements
+
+Beberapa pengembangan yang dapat ditambahkan:
+
+* [ ] 💳 Payment Gateway Integration
+* [ ] 📧 Email Reservation Confirmation
+* [ ] 📱 Responsive Mobile UI
+* [ ] 📊 Advanced Dashboard Analytics
+* [ ] 🔔 Reservation Notifications
+* [ ] 🧾 Automatic Invoice
+* [ ] 🔍 Advanced Room Search
+* [ ] 📅 Calendar-Based Booking
+* [ ] 🔐 Two-Factor Authentication
+* [ ] ☁️ Cloud Deployment
+
+---
+
+# 🎓 Learning Outcomes
+
+Melalui project ini, beberapa konsep yang dipelajari meliputi:
+
+```text
+Laravel
+   │
+   ├── MVC Architecture
+   ├── Routing
+   ├── Controllers
+   ├── Models
+   ├── Blade Template
+   ├── Authentication
+   ├── Database Migration
+   ├── CRUD
+   ├── Role Management
+   ├── Validation
+   └── Testing
+        │
+        ▼
+   Real World Application
+```
+
+---
+
+# 📈 Project Status
+
+<div align="center">
+
+| Component          | Status |
+| :----------------- | :----: |
+| 🏗️ Backend        |    ✅   |
+| 🗄️ Database       |    ✅   |
+| 👤 User Management |    ✅   |
+| 🏨 Room Management |    ✅   |
+| 📋 Reservation     |    ✅   |
+| 💳 Payment         |   🚧   |
+| 🧪 Testing         |   🚧   |
+| ☁️ Deployment      |   🔮   |
+
+</div>
+
+---
+
+# 👨‍💻 Developer
+
+<div align="center">
+
+<img src="https://github.com/hansss07.png" width="120"/>
+
+## Ahmad Raihan
+
+### Software Engineering Student
+
+Web Development • Mobile Development • Database • Cyber Security
+
+<br>
+
+<a href="https://github.com/hansss07">
+<img src="https://img.shields.io/badge/GitHub-hansss07-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+# ⭐ Support This Project
+
+Jika repository ini membantu atau menarik bagi kamu, jangan lupa memberikan **⭐ Star**.
+
+<div align="center">
+
+### 🏨 HOTEL RESERVATION SYSTEM
+
+**Plan • Book • Stay**
+
+<br>
+
+Made with ❤️ using **Laravel & MySQL**
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:0ea5e9&height=120&section=footer"/>
+
+</div>
